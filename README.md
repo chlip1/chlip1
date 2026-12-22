@@ -5,15 +5,7 @@
 </div>
 
 <div id="badges" align="center">
-  <a href="https://cv.chlipala.dev/">
-    <img src="https://img.shields.io/badge/CV-111827?style=for-the-badge&logo=readme&logoColor=white" alt="My CV"/>
-  </a>&nbsp;&nbsp;
-  <a href="https://www.linkedin.com/in/lchlipala/">
-    <img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/>
-  </a>&nbsp;&nbsp;
-  <a href="mailto:lukasz@chlipala.dev">
-    <img src="https://img.shields.io/badge/Email-444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/>
-  </a>
+<a href="https://cv.chlipala.dev/"><img src="https://img.shields.io/badge/CV-111827?style=for-the-badge&logo=readme&logoColor=white" alt="My CV"/></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/lchlipala/"><img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Badge"/></a>&nbsp;&nbsp;<a href="mailto:lukasz@chlipala.dev"><img src="https://img.shields.io/badge/Email-444?style=for-the-badge&logo=gmail&logoColor=white" alt="Email"/></a>
 </div>
 
 ---
