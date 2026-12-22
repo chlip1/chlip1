@@ -25,8 +25,8 @@ My experience, education and a PDF are in my CV: **[cv.chlipala.dev](https://cv.
 | Project | What it is |
 | --- | --- |
 | [**JoinBee**](https://joinbee.pl) ([docs](https://docs.joinbee.pl)) | SaaS for schools, academies and clubs: schedule, attendance, online payments and a public page, in one PWA. TypeScript, AWS Lambda, DynamoDB, React, Next.js. |
-| **Orbit** (private) | A private journal and shared expenses for groups of friends in one installable app: tasks, habits and notes per person, balances and games per group. TypeScript, React, AWS Lambda, DynamoDB, Cognito, OpenTofu. |
-| **Sentinel** (private) | A local voice assistant that orchestrates a team of AI coding agents on my Mac, with on-device speech recognition and synthesis, a desktop and phone app, and approvals confirmed with Touch ID or Face ID. TypeScript, Node.js, Electron, Three.js. |
+| **[Orbit](https://github.com/chlip1/orbit)** | A private journal and shared expenses for groups of friends in one installable app: tasks, habits and notes per person, balances and games per group. TypeScript, React, AWS Lambda, DynamoDB, Cognito, OpenTofu. |
+| **[Sentinel](https://github.com/chlip1/sentinel)** | A local voice assistant that orchestrates a team of AI coding agents on my Mac, with on-device speech recognition and synthesis, a desktop and phone app, and approvals confirmed with Touch ID or Face ID. TypeScript, Node.js, Electron, Three.js. |
 | [**Creative Development**](https://www.creative-development.pl) | Booking and payments for a social enterprise: online bookings, Stripe payments and an employee panel. TypeScript, Angular, AWS, MongoDB. |
 | [**Portfolio**](https://github.com/chlip1/portfolio) | The source of my CV site, built with Next.js and TypeScript, deployed to AWS S3 and CloudFront by GitHub Actions. |
 
