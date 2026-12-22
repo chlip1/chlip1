@@ -24,7 +24,7 @@ I build serverless backends on AWS and the TypeScript products on top of them, w
 My experience, education and a PDF are in my CV: **[cv.chlipala.dev](https://cv.chlipala.dev/)**.
 
 - 🚀 Software Engineer, currently working on event-driven microservices and search.
-- 🎓 MSc student in Computer Science at Gdańsk University of Technology.
+- 🎓 MSc in Computer Science from Gdańsk University of Technology.
 - 🌱 Exploring technical writing to share what I learn about software engineering.
 - ⚡ In my free time I build side projects, try new technologies and read.
 
