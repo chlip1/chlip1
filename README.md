@@ -7,7 +7,7 @@
 </a>
 </p>
 
-[CV](https://cv.chlipala.dev/) · [LinkedIn](https://www.linkedin.com/in/lchlipala/) · [lukasz@chlipala.dev](mailto:lukasz@chlipala.dev)
+<a href="https://cv.chlipala.dev/"><img src="https://img.shields.io/badge/CV-b8461c?style=for-the-badge&logo=readme&logoColor=white" alt="CV" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/lchlipala/"><img src="https://img.shields.io/badge/LinkedIn-2b2622?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:lukasz@chlipala.dev"><img src="https://img.shields.io/badge/Email-2b2622?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
 ### Projects
 
@@ -53,17 +53,17 @@ My CV site, deployed to S3 and CloudFront by GitHub Actions.<br />
 
 ### Tech I work with
 
-![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) &nbsp;
-![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) &nbsp;
-![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonwebservices&logoColor=white) &nbsp;
-![DynamoDB](https://img.shields.io/badge/DynamoDB-4053D6?style=flat-square&logo=amazondynamodb&logoColor=white) &nbsp;
-![OpenSearch](https://img.shields.io/badge/OpenSearch-005EB8?style=flat-square&logo=opensearch&logoColor=white) &nbsp;
-![React](https://img.shields.io/badge/React-20232A?style=flat-square&logo=react&logoColor=61DAFB) &nbsp;
-![Next.js](https://img.shields.io/badge/Next.js-000?style=flat-square&logo=nextdotjs&logoColor=white) &nbsp;
-![Angular](https://img.shields.io/badge/Angular-DD0031?style=flat-square&logo=angular&logoColor=white) &nbsp;
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white) &nbsp;
-![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) &nbsp;
-![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![TypeScript](https://img.shields.io/badge/TypeScript-2b2622?style=flat-square&logo=typescript&logoColor=e08a62)
+![Node.js](https://img.shields.io/badge/Node.js-2b2622?style=flat-square&logo=nodedotjs&logoColor=e08a62)
+![AWS](https://img.shields.io/badge/AWS-2b2622?style=flat-square)
+![DynamoDB](https://img.shields.io/badge/DynamoDB-2b2622?style=flat-square)
+![OpenSearch](https://img.shields.io/badge/OpenSearch-2b2622?style=flat-square&logo=opensearch&logoColor=e08a62)
+![React](https://img.shields.io/badge/React-2b2622?style=flat-square&logo=react&logoColor=e08a62)
+![Next.js](https://img.shields.io/badge/Next.js-2b2622?style=flat-square&logo=nextdotjs&logoColor=e08a62)
+![Angular](https://img.shields.io/badge/Angular-2b2622?style=flat-square&logo=angular&logoColor=e08a62)
+![Docker](https://img.shields.io/badge/Docker-2b2622?style=flat-square&logo=docker&logoColor=e08a62)
+![Playwright](https://img.shields.io/badge/Playwright-2b2622?style=flat-square)
+![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2b2622?style=flat-square&logo=githubactions&logoColor=e08a62)
 
 ### Education
 
