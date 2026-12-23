@@ -1,8 +1,8 @@
 <p>
 <a href="https://cv.chlipala.dev/">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
-    <img src="assets/banner-light.png" width="100%" alt="Łukasz Chlipała, Software Engineer II at ADTRAN. I build serverless backends on AWS and the TypeScript products on top." />
+    <source media="(prefers-color-scheme: dark)" srcset="assets/header-dark.png" />
+    <img src="assets/header-light.png" width="100%" alt="Łukasz Chlipała, Software Engineer II at ADTRAN. I build serverless backends on AWS and the TypeScript products on top." />
   </picture>
 </a>
 </p>
