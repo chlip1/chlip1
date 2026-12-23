@@ -51,7 +51,7 @@ My CV site, deployed to S3 and CloudFront by GitHub Actions.<br />
 <br clear="left" />
 </p>
 
-### About
+### Tech I work with
 
 ![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white) &nbsp;
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white) &nbsp;
@@ -65,5 +65,6 @@ My CV site, deployed to S3 and CloudFront by GitHub Actions.<br />
 ![Playwright](https://img.shields.io/badge/Playwright-2EAD33?style=flat-square&logo=playwright&logoColor=white) &nbsp;
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=flat-square&logo=githubactions&logoColor=white)
 
+### Education
 
-**Education:** Gdańsk University of Technology, MSc in Computer Science, BSc in IT Management, BEng in Robotics.
+Gdańsk University of Technology, MSc in Computer Science, BSc in IT Management, BEng in Robotics.
