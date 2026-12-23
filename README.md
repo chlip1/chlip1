@@ -9,6 +9,10 @@
 
 <a href="https://cv.chlipala.dev/"><img src="https://img.shields.io/badge/CV-b8461c?style=for-the-badge&logo=readme&logoColor=white" alt="CV" /></a>&nbsp;&nbsp;<a href="https://www.linkedin.com/in/lchlipala/"><img src="https://img.shields.io/badge/LinkedIn-2b2622?style=for-the-badge" alt="LinkedIn" /></a>&nbsp;&nbsp;<a href="mailto:lukasz@chlipala.dev"><img src="https://img.shields.io/badge/Email-2b2622?style=for-the-badge&logo=gmail&logoColor=white" alt="Email" /></a>
 
+### Education
+
+Gdańsk University of Technology, MSc in Computer Science, BSc in IT Management, BEng in Robotics.
+
 ### Projects
 
 <p>
@@ -64,7 +68,3 @@ My CV site, deployed to S3 and CloudFront by GitHub Actions.<br />
 ![Docker](https://img.shields.io/badge/Docker-2b2622?style=flat-square&logo=docker&logoColor=e08a62)
 ![Playwright](https://img.shields.io/badge/Playwright-2b2622?style=flat-square)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2b2622?style=flat-square&logo=githubactions&logoColor=e08a62)
-
-### Education
-
-Gdańsk University of Technology, MSc in Computer Science, BSc in IT Management, BEng in Robotics.
