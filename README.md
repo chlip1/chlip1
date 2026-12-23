@@ -1,8 +1,6 @@
 <p>
 <a href="https://cv.chlipala.dev/">
   <picture>
-    <source media="(max-width: 600px) and (prefers-color-scheme: dark)" srcset="assets/banner-mobile-dark.png" />
-    <source media="(max-width: 600px)" srcset="assets/banner-mobile-light.png" />
     <source media="(prefers-color-scheme: dark)" srcset="assets/banner-dark.png" />
     <img src="assets/banner-light.png" width="100%" alt="Łukasz Chlipała, Software Engineer II at ADTRAN, Gdańsk, Poland. I build serverless backends on AWS and the TypeScript products on top of them, four years in production." />
   </picture>
